@@ -1,0 +1,15 @@
+{
+  "chat_id": 123456789,
+  "client_to_server_tokens": [
+    "BOT_1_TOKEN",
+    "BOT_2_TOKEN",
+    "BOT_3_TOKEN",
+    "BOT_4_TOKEN"
+  ],
+  "server_to_client_tokens": [
+    "BOT_5_TOKEN",
+    "BOT_6_TOKEN",
+    "BOT_7_TOKEN",
+    "BOT_8_TOKEN"
+  ]
+}

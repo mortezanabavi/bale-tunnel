@@ -1,0 +1,16 @@
+[Unit]
+Description=Bale Tunnel server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/bale-tunnel
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/bale-tunnel/venv/bin/python /opt/bale-tunnel/bale_vpn_server.py
+User=baletunnel
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
